@@ -1,0 +1,15 @@
+{
+  "name": "secure-dev-skills",
+  "description": "Secure-by-design security skills for Claude Code — a comprehensive secure-development playbook (23 reference domains + a phase-by-phase secure build lifecycle).",
+  "owner": {
+    "name": "Siam Hossain"
+  },
+  "plugins": [
+    {
+      "name": "secure-development",
+      "source": "./plugins/secure-development",
+      "description": "Security playbook: 23 reference domains + a secure build lifecycle. Secure-by-design guidance Claude pulls in automatically while building or reviewing any software.",
+      "version": "1.6.0"
+    }
+  ]
+}

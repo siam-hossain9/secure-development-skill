@@ -1,0 +1,13 @@
+{
+  "name": "secure-development",
+  "displayName": "Secure Development",
+  "version": "1.6.0",
+  "description": "Security playbook for building software securely by design — 23 reference domains plus a phase-by-phase secure build lifecycle. Activates on code that handles user input, authentication, authorization, secrets, cryptography, databases, APIs, LLM/AI features, uploads, cloud/CI, or pasted/AI-generated code.",
+  "author": {
+    "name": "Siam Hossain"
+  },
+  "homepage": "https://github.com/siam-hossain9/secure-development-skill",
+  "repository": "https://github.com/siam-hossain9/secure-development-skill",
+  "license": "MIT",
+  "keywords": ["security", "secure-coding", "appsec", "owasp", "sdlc", "devsecops", "claude-skill", "secure-by-design"]
+}
